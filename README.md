@@ -18,11 +18,20 @@ Building reliable software, scalable architectures and meaningful digital produc
 
 ### `01` / About
 
-I'm a software engineer with 6+ years of professional experience, working across product development, software architecture and technical leadership. I combine hands-on engineering with a product-oriented mindset, from requirements and system design to implementation, deployment and production observability.
-
-As a co-founder and tech lead at **ProFinders**, I help build a multi-tenant B2B platform for service and maintenance management, connecting business needs with reliable technical solutions.
-
-I'm interested in challenging engineering problems, collaborative teams and products that create measurable value.
+<table width="100%">
+<tr>
+<td><sub>🔴 🟡 🟢</sub></td>
+<td align="right"><code>gabriel@developer: ~/about</code></td>
+</tr>
+<tr>
+<td colspan="2">
+<pre><code>➜ cat about.txt</code></pre>
+<p>I&#x27;m a software engineer with 6+ years of professional experience, working across product development, software architecture and technical leadership. I combine hands-on engineering with a product-oriented mindset, from requirements and system design to implementation, deployment and production observability.</p>
+<p>As a co-founder and tech lead at <strong>ProFinders</strong>, I help build a multi-tenant B2B platform for service and maintenance management, connecting business needs with reliable technical solutions.</p>
+<p>I&#x27;m interested in challenging engineering problems, collaborative teams and products that create measurable value.</p>
+</td>
+</tr>
+</table>
 
 ### `02` / Engineering focus
 
