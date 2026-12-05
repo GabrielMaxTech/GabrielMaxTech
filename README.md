@@ -1,19 +1,17 @@
 <div align="center">
 
-# Gabriel Max
+<h1>Gabriel Max</h1>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/animations/professional-titles-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/animations/professional-titles-light.svg">
   <img src="assets/animations/professional-titles-dark.svg" alt="Software Engineer · Full Stack Developer · Tech Lead · Co-founder" width="800">
-</picture>
-
-Building reliable software, scalable architectures and meaningful digital products.
-
-[Portfolio](https://gabrielmax.tech) · [LinkedIn](https://www.linkedin.com/in/gabrielmaxtech/) · [Instagram](https://www.instagram.com/gabrielmax.tech/)
-
-`Campina Grande, Brazil` · `B.Sc. Computer Science — UFCG`
-
+</picture><br>
+Building reliable software, scalable architectures and meaningful digital products.<br>
+<a href="https://gabrielmax.tech">Portfolio</a> · <a href="https://www.linkedin.com/in/gabrielmaxtech/">LinkedIn</a> · <a href="https://www.instagram.com/gabrielmax.tech/">Instagram</a><br>
+<code>Campina Grande, Brazil</code> · <code>B.Sc. Computer Science — UFCG</code>
+</p>
 </div>
 
 ---
@@ -152,18 +150,15 @@ Product engineering, architecture and technical leadership.
 
 <div align="center">
 
-### Let's build something meaningful.
-
-Open to software engineering and technical leadership opportunities.
-
-[Portfolio](https://gabrielmax.tech) · [LinkedIn](https://www.linkedin.com/in/gabrielmaxtech/) · [Instagram](https://www.instagram.com/gabrielmax.tech/)
-
-<sub>Engineering with purpose. Building with curiosity.</sub>
-
+<h3>Let's build something meaningful.</h3>
+<p>
+Open to software engineering and technical leadership opportunities.<br>
+<a href="https://gabrielmax.tech">Portfolio</a> · <a href="https://www.linkedin.com/in/gabrielmaxtech/">LinkedIn</a> · <a href="https://www.instagram.com/gabrielmax.tech/">Instagram</a><br>
+<sub>Engineering with purpose. Building with curiosity.</sub><br>
 <a href="https://gabrielmax.tech"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/animations/terminal-signature-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/animations/terminal-signature-light.svg">
-  <img src="assets/animations/terminal-signature-dark.svg" alt="$ gabrielmax.tech" width="210">
+  <img src="assets/animations/terminal-signature-dark.svg" alt="$ gabrielmax.tech" width="158">
 </picture></a>
-
+</p>
 </div>
