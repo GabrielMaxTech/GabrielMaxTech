@@ -42,17 +42,25 @@ I'm interested in challenging engineering problems, collaborative teams and prod
   <img src="assets/animations/technology-stack-dark.svg" alt="TypeScript, Node.js, NestJS, Angular, PostgreSQL, Prisma, Redis, Docker, React, Vue.js, Grafana, Prometheus, Python, Java" width="840">
 </picture>
 
-**Core stack**
+<details>
+<summary><strong>Technology stack details</strong></summary>
 
-`TypeScript` · `Node.js` · `NestJS` · `Angular` · `PostgreSQL` · `Prisma` · `Redis`
+<blockquote>
+<p>
+  <strong>Core stack</strong><br>
+  <code>TypeScript</code> · <code>Node.js</code> · <code>NestJS</code> · <code>Angular</code> · <code>PostgreSQL</code> · <code>Prisma</code> · <code>Redis</code>
+</p>
+<p>
+  <strong>Infrastructure &amp; quality</strong><br>
+  <code>Docker</code> · <code>AWS</code> · <code>Git</code> · <code>CI/CD</code> · <code>Prometheus</code> · <code>Grafana</code> · <code>Cypress</code> · <code>JUnit</code>
+</p>
+<p>
+  <strong>Additional experience</strong><br>
+  <code>JavaScript</code> · <code>Python</code> · <code>Java</code> · <code>React</code> · <code>Vue.js</code> · <code>Django</code> · <code>MongoDB</code>
+</p>
+</blockquote>
 
-**Infrastructure & quality**
-
-`Docker` · `AWS` · `Git` · `CI/CD` · `Prometheus` · `Grafana` · `Cypress` · `JUnit`
-
-**Additional experience**
-
-`JavaScript` · `Python` · `Java` · `React` · `Vue.js` · `Django` · `MongoDB`
+</details>
 
 ### `04` / Selected work
 
