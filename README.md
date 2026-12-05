@@ -77,37 +77,28 @@ I'm interested in challenging engineering problems, collaborative teams and prod
 </table>
 
 <details>
-<summary>Project details — accessible text</summary>
+<summary><strong>Project details</strong></summary>
 
-#### [ProFinders ↗](https://profinders.com.br)
-
-B2B SaaS Platform
-
-**Co-founder · Tech Lead · Full Stack Developer**
-
-A multi-tenant B2B SaaS platform for service and maintenance management, built on a distributed microservices architecture.
-
-`NestJS` · `Angular` · `TypeScript` · `Prisma` · `PostgreSQL` · `Redis`
-
-#### [gabrielmax.tech ↗](https://gabrielmax.tech)
-
-Personal Portfolio
-
-**Web Designer & Developer**
-
-A personal portfolio combining software engineering, professional experience and a developer-inspired visual identity.
-
-`Front-end` · `UI/UX` · `Web Design`
-
-#### [Mandacaru Films ↗](https://gabrielmax.tech/mandacarufilms)
-
-Institutional Website
-
-**Web Designer & Developer**
-
-An institutional website for an audiovisual production brand, designed to showcase its creative identity through a responsive, visually engaging digital experience.
-
-`Angular` · `UI/UX` · `Front-end`
+<blockquote>
+<p>
+  <strong><a href="https://profinders.com.br">ProFinders ↗</a></strong> · <sub>B2B SaaS Platform</sub><br>
+  <strong>Co-founder · Tech Lead · Full Stack Developer</strong><br>
+  A multi-tenant B2B SaaS platform for service and maintenance management, built on a distributed microservices architecture.<br>
+  <sub><code>NestJS</code> · <code>Angular</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>PostgreSQL</code> · <code>Redis</code></sub>
+</p>
+<p>
+  <strong><a href="https://gabrielmax.tech">gabrielmax.tech ↗</a></strong> · <sub>Personal Portfolio</sub><br>
+  <strong>Web Designer &amp; Developer</strong><br>
+  A personal portfolio combining software engineering, professional experience and a developer-inspired visual identity.<br>
+  <sub><code>Front-end</code> · <code>UI/UX</code> · <code>Web Design</code></sub>
+</p>
+<p>
+  <strong><a href="https://gabrielmax.tech/mandacarufilms">Mandacaru Films ↗</a></strong> · <sub>Institutional Website</sub><br>
+  <strong>Web Designer &amp; Developer</strong><br>
+  An institutional website for an audiovisual production brand, designed to showcase its creative identity through a responsive, visually engaging digital experience.<br>
+  <sub><code>Angular</code> · <code>UI/UX</code> · <code>Front-end</code></sub>
+</p>
+</blockquote>
 
 </details>
 
@@ -120,27 +111,26 @@ An institutional website for an audiovisual production brand, designed to showca
 </picture>
 
 <details>
-<summary>Background — accessible text</summary>
+<summary><strong>Background details</strong></summary>
 
-**FOUNDATION**
-
-**Federal University of Campina Grande — UFCG**  
-B.Sc. in Computer Science
-
-**COLLABORATION**
-
-**CodeX Jr.**  
-Software development, team collaboration and technical leadership.
-
-**ENGINEERING**
-
-**Predialize**  
-Professional software development experience.
-
-**PRODUCT & LEADERSHIP**
-
-**ProFinders**  
-Product engineering, architecture and technical leadership.
+<blockquote>
+<p>
+  <sub><code>FOUNDATION</code></sub> · <strong>Federal University of Campina Grande — UFCG</strong><br>
+  B.Sc. in Computer Science
+</p>
+<p>
+  <sub><code>COLLABORATION</code></sub> · <strong>CodeX Jr.</strong><br>
+  Software development, team collaboration and technical leadership.
+</p>
+<p>
+  <sub><code>ENGINEERING</code></sub> · <strong>Predialize</strong><br>
+  Professional software development experience.
+</p>
+<p>
+  <sub><code>PRODUCT &amp; LEADERSHIP</code></sub> · <strong>ProFinders</strong><br>
+  Product engineering, architecture and technical leadership.
+</p>
+</blockquote>
 
 </details>
 
