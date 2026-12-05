@@ -58,19 +58,17 @@ I'm interested in challenging engineering problems, collaborative teams and prod
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://profinders.com.br"><picture>
+<td width="33%" valign="top"><a href="https://profinders.com.br"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/profinders-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/projects/profinders-light.svg">
   <img src="assets/projects/profinders-dark.svg" alt="ProFinders — B2B SaaS Platform Co-founder · Tech Lead · Full Stack Developer A multi-tenant B2B SaaS platform for service and maintenance management, built on a distributed microservices architecture. NestJS · Angular · TypeScript · Prisma · PostgreSQL · Redis" width="420">
 </picture></a></td>
-<td width="50%" valign="top"><a href="https://gabrielmax.tech"><picture>
+<td width="33%" valign="top"><a href="https://gabrielmax.tech"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/gabrielmax-tech-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/projects/gabrielmax-tech-light.svg">
   <img src="assets/projects/gabrielmax-tech-dark.svg" alt="gabrielmax.tech — Personal Portfolio Web Designer &amp; Developer A personal portfolio combining software engineering, professional experience and a developer-inspired visual identity. Front-end · UI/UX · Web Design" width="420">
 </picture></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://gabrielmax.tech/mandacarufilms"><picture>
+<td width="33%" valign="top"><a href="https://gabrielmax.tech/mandacarufilms"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/mandacaru-films-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/projects/mandacaru-films-light.svg">
   <img src="assets/projects/mandacaru-films-dark.svg" alt="Mandacaru Films — Institutional Website Web Designer &amp; Developer An institutional website for an audiovisual production brand, designed to showcase its creative identity through a responsive, visually engaging digital experience. Angular · UI/UX · Front-end" width="420">
