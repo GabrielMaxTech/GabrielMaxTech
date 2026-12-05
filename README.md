@@ -1,0 +1,169 @@
+<div align="center">
+
+# Gabriel Max
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/professional-titles-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/animations/professional-titles-light.svg">
+  <img src="assets/animations/professional-titles-dark.svg" alt="Software Engineer · Full Stack Developer · Tech Lead · Co-founder" width="800">
+</picture>
+
+Building reliable software, scalable architectures and meaningful digital products.
+
+[Portfolio](https://gabrielmax.tech) · [LinkedIn](https://www.linkedin.com/in/gabrielmaxtech/) · [Instagram](https://www.instagram.com/gabrielmax.tech/)
+
+`Campina Grande, Brazil` · `B.Sc. Computer Science — UFCG`
+
+</div>
+
+---
+
+### `01` / About
+
+I'm a software engineer with 6+ years of professional experience, working across product development, software architecture and technical leadership. I combine hands-on engineering with a product-oriented mindset, from requirements and system design to implementation, deployment and production observability.
+
+As a co-founder and tech lead at **ProFinders**, I help build a multi-tenant B2B platform for service and maintenance management, connecting business needs with reliable technical solutions.
+
+I'm interested in challenging engineering problems, collaborative teams and products that create measurable value.
+
+### `02` / Engineering focus
+
+| Area | Focus |
+| :--- | :--- |
+| Architecture | Microservices, multi-tenancy, REST APIs, event-driven integration |
+| Backend | Domain modeling, authentication, authorization, relational databases |
+| Frontend | Angular, component architecture, responsive interfaces, UX |
+| Reliability | Automated testing, observability, performance analysis, CI/CD |
+| Leadership | Technical direction, code reviews, mentoring, product discovery |
+
+### `03` / Technology stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/technology-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/animations/technology-stack-light.svg">
+  <img src="assets/animations/technology-stack-dark.svg" alt="TypeScript, Node.js, NestJS, Angular, PostgreSQL, Prisma, Redis, Docker, React, Vue.js, Grafana, Prometheus, Python, Java" width="840">
+</picture>
+
+**Core stack**
+
+`TypeScript` · `Node.js` · `NestJS` · `Angular` · `PostgreSQL` · `Prisma` · `Redis`
+
+**Infrastructure & quality**
+
+`Docker` · `AWS` · `Git` · `CI/CD` · `Prometheus` · `Grafana` · `Cypress` · `JUnit`
+
+**Additional experience**
+
+`JavaScript` · `Python` · `Java` · `React` · `Vue.js` · `Django` · `MongoDB`
+
+### `04` / Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://profinders.com.br"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/profinders-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects/profinders-light.svg">
+  <img src="assets/projects/profinders-dark.svg" alt="ProFinders — B2B SaaS Platform Co-founder · Tech Lead · Full Stack Developer A multi-tenant B2B SaaS platform for service and maintenance management, built on a distributed microservices architecture. NestJS · Angular · TypeScript · Prisma · PostgreSQL · Redis" width="420">
+</picture></a></td>
+<td width="50%" valign="top"><a href="https://gabrielmax.tech"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/gabrielmax-tech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects/gabrielmax-tech-light.svg">
+  <img src="assets/projects/gabrielmax-tech-dark.svg" alt="gabrielmax.tech — Personal Portfolio Web Designer &amp; Developer A personal portfolio combining software engineering, professional experience and a developer-inspired visual identity. Front-end · UI/UX · Web Design" width="420">
+</picture></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gabrielmax.tech/mandacarufilms"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/mandacaru-films-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects/mandacaru-films-light.svg">
+  <img src="assets/projects/mandacaru-films-dark.svg" alt="Mandacaru Films — Institutional Website Web Designer &amp; Developer An institutional website for an audiovisual production brand, designed to showcase its creative identity through a responsive, visually engaging digital experience. Angular · UI/UX · Front-end" width="420">
+</picture></a></td>
+</tr>
+</table>
+
+<details>
+<summary>Project details — accessible text</summary>
+
+#### [ProFinders ↗](https://profinders.com.br)
+
+B2B SaaS Platform
+
+**Co-founder · Tech Lead · Full Stack Developer**
+
+A multi-tenant B2B SaaS platform for service and maintenance management, built on a distributed microservices architecture.
+
+`NestJS` · `Angular` · `TypeScript` · `Prisma` · `PostgreSQL` · `Redis`
+
+#### [gabrielmax.tech ↗](https://gabrielmax.tech)
+
+Personal Portfolio
+
+**Web Designer & Developer**
+
+A personal portfolio combining software engineering, professional experience and a developer-inspired visual identity.
+
+`Front-end` · `UI/UX` · `Web Design`
+
+#### [Mandacaru Films ↗](https://gabrielmax.tech/mandacarufilms)
+
+Institutional Website
+
+**Web Designer & Developer**
+
+An institutional website for an audiovisual production brand, designed to showcase its creative identity through a responsive, visually engaging digital experience.
+
+`Angular` · `UI/UX` · `Front-end`
+
+</details>
+
+### `05` / Background
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/career-timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/animations/career-timeline-light.svg">
+  <img src="assets/animations/career-timeline-dark.svg" alt="FOUNDATION Federal University of Campina Grande — UFCG B.Sc. in Computer Science COLLABORATION CodeX Jr. Software development, team collaboration and technical leadership. ENGINEERING Predialize Professional software development experience. PRODUCT &amp; LEADERSHIP ProFinders Product engineering, architecture and technical leadership." width="840">
+</picture>
+
+<details>
+<summary>Background — accessible text</summary>
+
+**FOUNDATION**
+
+**Federal University of Campina Grande — UFCG**  
+B.Sc. in Computer Science
+
+**COLLABORATION**
+
+**CodeX Jr.**  
+Software development, team collaboration and technical leadership.
+
+**ENGINEERING**
+
+**Predialize**  
+Professional software development experience.
+
+**PRODUCT & LEADERSHIP**
+
+**ProFinders**  
+Product engineering, architecture and technical leadership.
+
+</details>
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
+
+Open to software engineering and technical leadership opportunities.
+
+[Portfolio](https://gabrielmax.tech) · [LinkedIn](https://www.linkedin.com/in/gabrielmaxtech/) · [Instagram](https://www.instagram.com/gabrielmax.tech/)
+
+<sub>Engineering with purpose. Building with curiosity.</sub>
+
+<a href="https://gabrielmax.tech"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/terminal-signature-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/animations/terminal-signature-light.svg">
+  <img src="assets/animations/terminal-signature-dark.svg" alt="$ gabrielmax.tech" width="210">
+</picture></a>
+
+</div>
